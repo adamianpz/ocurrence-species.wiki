@@ -43,4 +43,13 @@ Podemos visualizar el mapa con:
 * #annotation scale y annotation_north_arrow nos permite incluir en el mapa una flecha de norte y la escala
 * #theme nos permite modificar diferentes atributos de la forma del mapa incluyendo el background y la leyenda, aqui se pueden modificar desde la posicion de la leyenda hasta el color y tamaño del texto.
 
-
+Referencias/paginas utiles
+* https://ggplot2.tidyverse.org/articles/ggplot2-specs.html#colour-and-fill-3
+* https://ggplot2.tidyverse.org/reference/geom_point.html
+* https://www.r-spatial.org/r/2018/10/25/ggplot2-sf.html
+* https://cran.r-project.org/web/packages/rnaturalearth/vignettes/rnaturalearth.html
+* https://ropensci.org/tutorials/rnaturalearth_tutorial/
+* https://eriqande.github.io/rep-res-web/lectures/making-maps-with-R.html
+* https://github.com/nacmarino/Maps/blob/master/Scripts/Latin%20America%20Map.R
+* https://www.r-graph-gallery.com/239-custom-layout-legend-ggplot2.html
+* https://www.datanovia.com/en/blog/ggplot-colors-best-tricks-you-will-love/
